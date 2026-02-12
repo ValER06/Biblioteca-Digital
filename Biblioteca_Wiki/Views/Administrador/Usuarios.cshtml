@@ -1,0 +1,40 @@
+@model List<Biblioteca_Wiki.Models.Usuario>
+@{
+    ViewData["Title"] = "Usuarios";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Usuarios Registrados</h2>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensaje"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th><strong>Nombre</strong></th>
+            <th><strong>Correo</strong></th>
+            <th><strong>Acciones</strong></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@(u.Nombre ?? "Sin nombre")</td>
+                <td>@(u.Correo ?? "Sin correo")</td>
+                <td>
+                    <a asp-action="DetalleUsuario" asp-route-id="@u.Id" class="btn btn-primary btn-sm">Más información</a>
+                    <a asp-action="CambiarContrasenaUsuario" asp-route-id="@u.Id" class="btn btn-warning btn-sm">Contraseña</a>
+                    <a asp-action="EstadisticasUsuario" asp-route-id="@u.Id" class="btn btn-info btn-sm">Estadísticas</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

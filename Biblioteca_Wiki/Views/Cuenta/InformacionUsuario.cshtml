@@ -1,0 +1,31 @@
+@model Biblioteca_Wiki.Models.Usuario
+@{
+    ViewData["Title"] = "Información del Usuario";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">Información de la Cuenta</h2>
+
+    <dl class="row">
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@(!string.IsNullOrEmpty(Model.Nombre) ? Model.Nombre : "No especificado")</dd>
+
+        <dt class="col-sm-3">Apellidos</dt>
+        <dd class="col-sm-9">@(!string.IsNullOrEmpty(Model.Apellidos) ? Model.Apellidos : "No especificado")</dd>
+
+        <dt class="col-sm-3">Correo</dt>
+        <dd class="col-sm-9">@(!string.IsNullOrEmpty(Model.Correo) ? Model.Correo : "No especificado")</dd>
+
+        <dt class="col-sm-3">Dirección</dt>
+        <dd class="col-sm-9">@((!string.IsNullOrEmpty(Model.Calle) ? Model.Calle : "No especificada") + ", " + (!string.IsNullOrEmpty(Model.Colonia) ? Model.Colonia : "No especificada"))</dd>
+
+        <dt class="col-sm-3">Edad</dt>
+        <dd class="col-sm-9">@((Model.Edad > 0) ? Model.Edad + " años" : "No especificada")</dd>
+    </dl>
+
+    <div class="mt-4">
+        <a asp-action="CambiarContrasena" class="btn btn-outline-primary me-2">Cambiar contraseña</a>
+        <a asp-action="EliminarCuenta" class="btn btn-outline-danger" onclick="return confirm('¿Seguro que deseas eliminar tu cuenta?');">Eliminar perfil</a>
+    </div>
+</div>

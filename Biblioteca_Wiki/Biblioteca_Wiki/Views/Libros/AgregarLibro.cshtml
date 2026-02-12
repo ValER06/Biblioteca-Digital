@@ -1,0 +1,140 @@
+@model Biblioteca_Wiki.Models.Libro
+@{
+    ViewData["Title"] = "Agregar Libro";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4">Agregar nuevo libro</h2>
+
+<form asp-action="AgregarLibro" asp-controller="Libros" method="post" enctype="multipart/form-data" class="p-3 border rounded shadow-sm">
+    <div class="row">
+        <div class="col-md-6">
+            <label>Descripción</label>
+            <input asp-for="Descripcion" class="form-control" required />
+        </div>
+        <div class="col-md-6">
+            <label>Signatura Tipográfica</label>
+            <input asp-for="SignaturaTipografica" class="form-control" />
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>Número de adquisición</label>
+            <input asp-for="NoAdquisicion" class="form-control" />
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>Volúmenes</label>
+            @Html.EditorFor(model => model.Volumenes)
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>Autor</label>
+            <input asp-for="Autor" class="form-control" />
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>Fecha de edición</label>
+            <input asp-for="FechaEdicion" type="date" class="form-control" />
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>No. edición</label>
+            <input asp-for="NoEdicion" class="form-control" />
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>No. páginas</label>
+            <input asp-for="NoPaginas" class="form-control" />
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>ISBN</label>
+            <input asp-for="ISBN" class="form-control" />
+        </div>
+        <div class="col-md-6 mt-3">
+            <label>Ejemplares</label>
+            <input asp-for="Ejemplares" class="form-control" />
+        </div>
+
+        <!-- Materia -->
+        <div class="col-md-6 mt-3">
+            <label>Materia</label>
+            <select id="materiaSelect" name="IdMateria" class="form-control">
+                @foreach (var item in ViewBag.Materias)
+                {
+                    <option value="@item.Id">@item.Nombre</option>
+                }
+                <option value="otro">Otro</option>
+            </select>
+            <input type="text" id="nuevaMateria" name="NuevaMateria" class="form-control mt-2 d-none" placeholder="Nueva materia" />
+        </div>
+
+        <!-- Rango -->
+        <div class="col-md-6 mt-3">
+            <label>Rango</label>
+            <select id="rangoSelect" name="IdRango" class="form-control">
+                @foreach (var item in ViewBag.Rangos)
+                {
+                    <option value="@item.Id">@item.Nombre</option>
+                }
+                <option value="otro">Otro</option>
+            </select>
+            <input type="text" id="nuevoRango" name="NuevoRango" class="form-control mt-2 d-none" placeholder="Nuevo rango" />
+        </div>
+
+        <!-- Editorial -->
+        <div class="col-md-6 mt-3">
+            <label>Editorial</label>
+            <select id="editorialSelect" name="IdEditorial" class="form-control">
+                @foreach (var item in ViewBag.Editoras)
+                {
+                    <option value="@item.Id">@item.Nombre</option>
+                }
+                <option value="otro">Otro</option>
+            </select>
+            <input type="text" id="nuevaEditorial" name="NuevaEditorial" class="form-control mt-2 d-none" placeholder="Nueva editorial" />
+        </div>
+
+        <!-- Lugar -->
+        <div class="col-md-6 mt-3">
+            <label>Lugar</label>
+            <select id="lugarSelect" name="IdLugar" class="form-control">
+                @foreach (var item in ViewBag.Lugares)
+                {
+                    <option value="@item.Id">@item.Nombre</option>
+                }
+                <option value="otro">Otro</option>
+            </select>
+            <input type="text" id="nuevoLugar" name="NuevoLugar" class="form-control mt-2 d-none" placeholder="Nuevo lugar" />
+        </div>
+
+        <!-- Estatus -->
+        <div class="col-md-6 mt-3">
+            <label>Estatus</label>
+            @{
+                var listaEstatus = new SelectList(ViewBag.Statuses, "Id", "Descripcion");
+            }
+            <select asp-for="IdStatus" class="form-control" asp-items="listaEstatus"></select>
+        </div>
+
+        <!-- Imagen -->
+        <div class="col-md-6 mt-3">
+            <label>Imagen del libro</label>
+            <input type="file" name="Imagen" class="form-control" />
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <button type="submit" class="btn btn-success">Guardar Libro</button>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        function toggleCampoOtro(selectId, inputId) {
+            const select = document.getElementById(selectId);
+            const input = document.getElementById(inputId);
+            select.addEventListener('change', function () {
+                input.classList.toggle('d-none', this.value !== 'otro');
+            });
+        }
+
+        toggleCampoOtro('materiaSelect', 'nuevaMateria');
+        toggleCampoOtro('rangoSelect', 'nuevoRango');
+        toggleCampoOtro('editorialSelect', 'nuevaEditorial');
+        toggleCampoOtro('lugarSelect', 'nuevoLugar');
+    </script>
+}

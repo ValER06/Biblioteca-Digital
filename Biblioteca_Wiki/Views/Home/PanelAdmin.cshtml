@@ -1,0 +1,29 @@
+@{
+    ViewData["Title"] = "Panel de Administración";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Panel del Administrador</h2>
+
+    <div class="row g-3">
+        <div class="col-md-4">
+            <a class="btn btn-primary w-100" asp-controller="Libros" asp-action="AgregarLibro">📚 Agregar Libro</a>
+        </div>
+        <div class="col-md-4">
+            <a class="btn btn-secondary w-100" asp-controller="Libros" asp-action="CatalogoAdmin">📖 Ver/Editar Libros</a>
+        </div>
+        <div class="col-md-4">
+            <a class="btn btn-success w-100" asp-controller="Administrador" asp-action="Usuarios">👥 Gestión de Usuarios</a>
+        </div>
+        <div class="col-md-4">
+            <a class="btn btn-warning w-100" asp-controller="Prestamos" asp-action="PrestamosPendientes">📦 Solicitudes de Préstamos</a>
+        </div>
+        <div class="col-md-4">
+            <a class="btn btn-info w-100" asp-controller="Eventos" asp-action="Index">🎉 Eventos</a>
+        </div>
+        <div class="col-md-4">
+            <a class="btn btn-dark w-100" asp-controller="Contacto" asp-action="Index">📞 Editar Contacto</a>
+        </div>
+    </div>
+</div>

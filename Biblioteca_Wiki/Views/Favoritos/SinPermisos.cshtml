@@ -1,0 +1,10 @@
+@{
+    ViewData["Title"] = "Acceso Restringido";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5 text-center">
+    <h2 class="text-danger mb-4">Acceso Restringido</h2>
+    <p class="lead">@ViewBag.Mensaje</p>
+    <a asp-controller="Cuenta" asp-action="Login" class="btn btn-primary mt-3">Iniciar sesión</a>
+</div>

@@ -1,0 +1,55 @@
+@model List<Biblioteca_Wiki.Models.Libro>
+@{
+    ViewData["Title"] = "Mis Favoritos";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">Libros guardados como favoritos</h2>
+
+    @if (Model == null || !Model.Any())
+    {
+        <p>No has agregado libros a favoritos.</p>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var libro in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img id="img-libro-@libro.IdLibro" class="card-img-top img-fluid" data-id="@libro.IdLibro" />
+                        <div class="card-body">
+                            <h5 class="card-title">@libro.Descripcion</h5>
+                            <p class="card-text">Autor: @libro.Autor</p>
+                            <a asp-controller="Catalogo" asp-action="DetalleUsuario" asp-route-id="@libro.IdLibro" class="btn btn-primary">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        window.addEventListener("load", function () {
+            const extensiones = ["jpg", "jpeg", "png"];
+            document.querySelectorAll("img[data-id]").forEach(function (img) {
+                const id = img.getAttribute("data-id");
+                let index = 0;
+                function probarSiguiente() {
+                    if (index >= extensiones.length) {
+                        img.src = "/img/default.png";
+                        return;
+                    }
+                    const ext = extensiones[index++];
+                    const prueba = new Image();
+                    prueba.onload = () => img.src = prueba.src;
+                    prueba.onerror = probarSiguiente;
+                    prueba.src = `/img/Lib${id}.${ext}`;
+                }
+                probarSiguiente();
+            });
+        });
+    </script>
+}

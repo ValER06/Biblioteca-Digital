@@ -1,0 +1,15 @@
+@model Biblioteca_Wiki.Models.Usuario
+@{
+    ViewData["Title"] = "Detalles del Usuario";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Información del Usuario</h2>
+<ul class="list-group">
+    <li class="list-group-item">Nombre: @(Model.Nombre ?? "Sin nombre")</li>
+    <li class="list-group-item">Apellidos: @(Model.Apellidos ?? "Sin apellidos")</li>
+    <li class="list-group-item">Correo: @(Model.Correo ?? "Sin correo")</li>
+    <li class="list-group-item">Dirección: @(Model.Calle ?? "-"), @(Model.Colonia ?? "-")</li>
+    <li class="list-group-item">Edad: @(Model.Edad?.ToString() ?? "Sin edad")</li>
+</ul>
+<a asp-action="Usuarios" class="btn btn-secondary mt-3">Volver</a>

@@ -1,0 +1,36 @@
+@model List<Biblioteca_Wiki.Models.Prestamo>
+@{
+    var usuario = ViewBag.Usuario as Biblioteca_Wiki.Models.Usuario;
+    ViewData["Title"] = "Estadísticas";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Historial de Préstamos - @(usuario?.Nombre ?? "Usuario desconocido")</h2>
+
+@if (Model == null || !Model.Any())
+{
+    <p>No hay préstamos registrados.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Título del Libro</th>
+                <th>Fecha de Préstamo</th>
+                <th>Fecha de Devolución</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var p in Model)
+            {
+                <tr>
+                    <td>@(p.Libro?.Descripcion ?? "Sin título")</td>
+                    <td>@(p.FechaPrestamo.HasValue ? p.FechaPrestamo.Value.ToString("dd/MM/yyyy") : "Sin fecha")</td>
+                    <td>@(p.FechaDevolucion.HasValue ? p.FechaDevolucion.Value.ToString("dd/MM/yyyy") : "No devuelto")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a asp-action="Usuarios" class="btn btn-secondary mt-3">Volver</a>

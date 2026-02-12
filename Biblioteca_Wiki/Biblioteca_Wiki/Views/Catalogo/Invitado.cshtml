@@ -1,0 +1,145 @@
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Catálogo Invitado";
+}
+@model List<Biblioteca_Wiki.Models.Libro>
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+    var searchValue = Context?.Request?.Query["search"].ToString() ?? "";
+}
+
+<div id="loader-wrapper">
+    <div id="loader"></div>
+    <div class="loader-section section-left"></div>
+    <div class="loader-section section-right"></div>
+</div>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"><i class="fas fa-book-open me-2"></i>Vista Invitado</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" asp-controller="Catalogo" asp-action="Invitado">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" asp-controller="Favoritos" asp-action="Index">Favoritos</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Home/Informacion">Información</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Home/Contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="tm-hero d-flex justify-content-center align-items-center" style="background-image: url('/img/portada.jpg'); background-size: cover; height: 300px;">
+    <form class="d-flex tm-search-form" asp-action="Invitado" asp-controller="Catalogo" method="get">
+        <input name="search" class="form-control tm-search-input" type="search" placeholder="Buscar libros..." aria-label="Search" value="@searchValue" />
+        <button class="btn btn-outline-success tm-search-btn" type="submit">
+            <i class="fas fa-search"></i>
+        </button>
+    </form>
+</div>
+
+<div class="container-fluid tm-container-content tm-mt-60">
+    <div class="row mb-4">
+        <h2 class="col-6 tm-text-primary">Colección de Libros</h2>
+        <div class="col-6 d-flex justify-content-end align-items-center">
+            <form class="tm-text-primary d-flex align-items-center">
+                Página
+                <input id="page-number-input" type="number" min="1" value="1" class="tm-input-paging tm-text-primary mx-2" style="width: 3rem;">
+                de <span id="total-pages-span">0</span>
+            </form>
+        </div>
+    </div>
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="row">
+            <div class="col-12 text-center">
+                <p>No se encontraron libros para mostrar.</p>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="row tm-mb-90 tm-gallery">
+            @foreach (var libro in Model)
+            {
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+                    <figure class="effect-ming tm-video-item">
+                        <img id="img-libro-@libro.IdLibro"
+                             class="img-fluid img-libro"
+                             alt="Portada de @(libro.Descripcion ?? "Libro")"
+                             data-id="@libro.IdLibro" />
+                        <figcaption class="d-flex align-items-center justify-content-center">
+                            <h2>@(libro.Descripcion ?? "Sin título")</h2>
+                            <a asp-controller="Libros" asp-action="Detalle" asp-route-id="@libro.IdLibro">Ver más</a>
+                        </figcaption>
+                    </figure>
+                    <div class="d-flex justify-content-between tm-text-gray">
+                        <span>@(libro.Status?.Descripcion ?? "Sin estado")</span>
+                        <span>@(libro.Materia?.Descripcion ?? "Sin materia")</span>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+    <div class="row tm-mb-90">
+        <div class="col-12 d-flex justify-content-between align-items-center tm-paging-col">
+            <a href="#" class="btn btn-primary tm-btn-prev mb-2 disabled">Anterior</a>
+            <div class="tm-paging d-flex">
+                <a href="#" class="active tm-paging-link">1</a>
+                <a href="#" class="tm-paging-link">2</a>
+                <a href="#" class="tm-paging-link">3</a>
+                <a href="#" class="tm-paging-link">4</a>
+            </div>
+            <a href="#" class="btn btn-primary tm-btn-next">Siguiente</a>
+        </div>
+    </div>
+</div>
+
+<footer class="tm-bg-gray pt-5 pb-3 tm-text-gray tm-footer">
+    <div class="container-fluid tm-container-small">
+        <div class="row">
+            <div class="col-lg-6 col-md-12 col-12 px-5 mb-5">
+                <h3 class="tm-text-primary mb-4 tm-footer-title">Gaspar Castaño de Sosa</h3>
+                <p>Colección de la biblioteca</p>
+            </div>
+            <div class="col-lg-6 col-md-12 col-12 px-5 mb-5 text-end">
+                <ul class="tm-social-links d-flex justify-content-end">
+                    <li><a href="https://facebook.com"><i class="fab fa-facebook"></i></a></li>
+                </ul>
+                <p class="tm-text-gray">Derechos reservados.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+@section Scripts {
+    <script src="~/js/plugins.js"></script>
+    <script>
+        window.addEventListener("load", function () {
+            const extensiones = ["jpg", "jpeg", "png"];
+            document.querySelectorAll("img[data-id]").forEach(function (img) {
+                const id = img.getAttribute("data-id");
+                let index = 0;
+                function probarSiguiente() {
+                    if (index >= extensiones.length) {
+                        img.src = "/img/default.png";
+                        return;
+                    }
+                    const ext = extensiones[index++];
+                    const prueba = new Image();
+                    prueba.onload = function () {
+                        img.src = prueba.src;
+                    };
+                    prueba.onerror = probarSiguiente;
+                    prueba.src = `/img/Lib${id}.${ext}`;
+                }
+                probarSiguiente();
+            });
+        });
+    </script>
+}

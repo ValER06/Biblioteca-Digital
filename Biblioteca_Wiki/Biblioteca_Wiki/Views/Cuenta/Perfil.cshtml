@@ -1,0 +1,90 @@
+@model Biblioteca_Wiki.Models.Usuario
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Perfil";
+}
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" asp-controller="Catalogo" asp-action="Invitado">
+            <i class="fas fa-book-open me-2"></i>Vista Invitado
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" asp-controller="Catalogo" asp-action="Usuario">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" asp-controller="Favoritos" asp-action="Index">Favoritos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" asp-controller="Home" asp-action="Informacion">Información</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" asp-controller="Home" asp-action="Contacto">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5 text-center">
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success">@TempData["Mensaje"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    @if (Model == null)
+    {
+        <h3>No tienes información, regístrate</h3>
+        <a asp-controller="Cuenta" asp-action="Registrar" class="btn btn-primary mt-3">Ir al perfil de registro</a>
+    }
+    else
+    {
+        <h2 class="mb-4">Bienvenido, @(!string.IsNullOrEmpty(Model.Nombre) ? Model.Nombre : "Usuario")</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <!-- Foto de perfil -->
+                <div class="mb-3">
+                    <img src="@(string.IsNullOrEmpty(Model.FotoPerfilUrl) ? Url.Content("~/img/default-user.png") : Model.FotoPerfilUrl)"
+                         class="rounded-circle mb-3"
+                         alt="Foto de perfil"
+                         width="120" height="120" />
+                </div>
+
+                <!-- Datos principales -->
+                <dl class="row text-start">
+                    <dt class="col-sm-4">Nombre</dt>
+                    <dd class="col-sm-8">@(!string.IsNullOrEmpty(Model.Nombre) ? Model.Nombre : "No especificado")</dd>
+                    <dt class="col-sm-4">Apellidos</dt>
+                    <dd class="col-sm-8">@(!string.IsNullOrEmpty(Model.Apellidos) ? Model.Apellidos : "No especificado")</dd>
+                    <dt class="col-sm-4">Correo</dt>
+                    <dd class="col-sm-8">@(!string.IsNullOrEmpty(Model.Correo) ? Model.Correo : "No especificado")</dd>
+                    <dt class="col-sm-4">Dirección</dt>
+                    <dd class="col-sm-8">
+                        @((!string.IsNullOrEmpty(Model.Calle) ? Model.Calle : "No especificada") +
+                        (string.IsNullOrEmpty(Model.Colonia) ? "" : ", " + Model.Colonia))
+                    </dd>
+                    <dt class="col-sm-4">Edad</dt>
+                    <dd class="col-sm-8">@((Model.Edad > 0) ? Model.Edad + " años" : "No especificada")</dd>
+                </dl>
+
+                <!-- Acciones -->
+                <div class="mt-4">
+                    <a asp-action="EditarPerfil" class="btn btn-outline-secondary me-2">Editar perfil</a>
+                    <a asp-action="CambiarContrasena" class="btn btn-outline-primary me-2">Cambiar contraseña</a>
+                    <a asp-action="Notificaciones" class="btn btn-outline-info me-2">Ver notificaciones</a>
+                    <a asp-controller="Favoritos" asp-action="Index" class="btn btn-outline-warning me-2">Mis favoritos</a>
+                    <a asp-action="EliminarCuenta" class="btn btn-outline-danger" onclick="return confirm('¿Seguro que deseas eliminar tu cuenta?');">Eliminar perfil</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>

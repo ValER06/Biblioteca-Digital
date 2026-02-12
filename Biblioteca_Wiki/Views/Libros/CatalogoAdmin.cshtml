@@ -1,0 +1,37 @@
+@model List<Biblioteca_Wiki.Models.Libro>
+@{
+    ViewData["Title"] = "Catálogo Admin";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2>Catálogo de Libros</h2>
+
+    <table class="table table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>Imagen</th>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Editar</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var libro in Model)
+            {
+                <tr>
+                    <td>
+                        <img src="@libro.ImagenRuta" width="80" class="rounded shadow-sm" />
+                    </td>
+                    <td>@libro.Descripcion</td>
+                    <td>@libro.Autor</td>
+                    <td>
+                        <a class="btn btn-sm btn-outline-primary" asp-controller="Libros" asp-action="Editar" asp-route-id="@libro.IdLibro">
+                            <i class="fas fa-edit"></i> Editar
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

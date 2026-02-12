@@ -1,0 +1,51 @@
+@model List<Biblioteca_Wiki.Models.Asistencia>
+@{
+    ViewData["Title"] = "Lista de Asistencias";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Asistencias del Evento</h2>
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-info text-center">
+            No hay usuarios registrados para este evento.
+        </div>
+    }
+    else
+    {
+        <table class="table table-bordered table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>Usuario</th>
+                    <th>Correo</th>
+                    <th>Asistencia</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var asistencia in Model)
+                {
+                    <tr>
+                        <td>@(asistencia.Usuario?.Nombre ?? "Sin nombre") @(asistencia.Usuario?.Apellidos ?? "")</td>
+                        <td>@(asistencia.Usuario?.Correo ?? "Sin correo")</td>
+                        <td>
+                            @if (asistencia.Asistira)
+                            {
+                                <span class="badge bg-success">Asistirá</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">No asistirá</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    <div class="text-center mt-4">
+        <a asp-controller="Eventos" asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+</div>

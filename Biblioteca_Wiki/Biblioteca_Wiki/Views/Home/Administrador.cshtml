@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Panel del Administrador";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Panel del Administrador</h2>
+
+    <div class="row">
+        <div class="col-md-4">
+            <a href="@Url.Action("Agregar", "Libros")" class="btn btn-primary btn-block mb-3">📚 Agregar Libro</a>
+            <a href="@Url.Action("ListaUsuarios", "Administrador")" class="btn btn-info btn-block mb-3">👥 Usuarios</a>
+            <a href="@Url.Action("Eventos", "Administrador")" class="btn btn-success btn-block mb-3">📆 Eventos</a>
+            <a href="@Url.Action("Solicitudes", "Administrador")" class="btn btn-warning btn-block mb-3">📨 Solicitudes de Libros</a>
+            <a href="@Url.Action("EditarContacto", "Administrador")" class="btn btn-secondary btn-block mb-3">📞 Editar Información de Contacto</a>
+        </div>
+    </div>
+</div>

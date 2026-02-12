@@ -1,0 +1,42 @@
+@{
+    ViewData["Title"] = "Cambiar Contraseña";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mt-4">Cambiar Contraseña</h2>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensaje"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<form asp-action="CambiarContrasena" method="post">
+    @Html.AntiForgeryToken()
+    <div class="form-group">
+        <label for="nuevaContrasena">Nueva Contraseña</label>
+        <input type="password" name="nuevaContrasena" id="nuevaContrasena" class="form-control" required />
+    </div>
+    <div class="form-group mt-2">
+        <label for="confirmarContrasena">Confirmar Contraseña</label>
+        <input type="password" name="confirmarContrasena" id="confirmarContrasena" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-success mt-2" onclick="return validarContrasena();">Guardar Cambios</button>
+</form>
+
+@section Scripts {
+    <script>
+        function validarContrasena() {
+            const pass = document.getElementById("nuevaContrasena").value;
+            const confirm = document.getElementById("confirmarContrasena").value;
+            if (pass !== confirm) {
+                alert("Las contraseñas no coinciden.");
+                return false;
+            }
+            return true;
+        }
+    </script>
+}

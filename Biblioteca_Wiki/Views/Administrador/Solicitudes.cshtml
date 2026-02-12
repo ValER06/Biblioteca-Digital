@@ -1,0 +1,49 @@
+@model List<Biblioteca_Wiki.Models.Solicitud>
+
+@{
+    ViewData["Title"] = "Solicitudes de Préstamo";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Solicitudes de Préstamo</h2>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensaje"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Usuario</th>
+            <th>Libro</th>
+            <th>Fecha Solicitud</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var solicitud in Model)
+        {
+            <tr>
+                <td>@(solicitud.Usuario?.Nombre ?? "Sin usuario") @(solicitud.Usuario?.Apellidos ?? "")</td>
+                <td>@(solicitud.Libro?.Descripcion ?? "Sin libro")</td>
+                <td>@solicitud.FechaSolicitud.ToShortDateString()</td>
+                <td>
+                    <form asp-action="AceptarSolicitud" method="post">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="idSolicitud" value="@solicitud.Id" />
+                        <label>Préstamo:</label>
+                        <input type="date" name="fechaPrestamo" class="form-control mb-1" required />
+                        <label>Devolución:</label>
+                        <input type="date" name="fechaDevolucion" class="form-control mb-1" required />
+                        <button class="btn btn-success mt-2">Aceptar</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

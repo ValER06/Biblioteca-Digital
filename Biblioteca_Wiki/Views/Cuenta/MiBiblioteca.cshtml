@@ -1,0 +1,142 @@
+@model (List<Biblioteca_Wiki.Models.Prestamo> prestamos, List<Biblioteca_Wiki.Models.Libro> favoritos)
+
+@{
+    ViewData["Title"] = "Mi Biblioteca";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4 text-center">
+        <i class="fas fa-user me-2"></i> Mi Biblioteca
+    </h2>
+
+    <!-- Pestañas de navegación -->
+    <ul class="nav nav-tabs justify-content-center" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="prestamos-tab" data-bs-toggle="tab" data-bs-target="#prestamos" type="button" role="tab">
+                <i class="fas fa-history me-1"></i> Historial de Préstamos
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="favoritos-tab" data-bs-toggle="tab" data-bs-target="#favoritos" type="button" role="tab">
+                <i class="fas fa-star me-1"></i> Mis Favoritos
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content mt-4" id="myTabContent">
+        <!-- Historial de préstamos -->
+        <div class="tab-pane fade show active" id="prestamos" role="tabpanel">
+            @if (!Model.prestamos.Any())
+            {
+                <div class="alert alert-info text-center shadow-sm p-3">
+                    No has solicitado ningún libro aún.
+                </div>
+            }
+            else
+            {
+                <div class="row">
+                    @foreach (var p in Model.prestamos)
+                    {
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card h-100 shadow-sm border-0">
+                                <div class="card-header bg-primary text-white">
+                                    <i class="fas fa-book me-2"></i>@(p.Libro?.Descripcion ?? "Libro no disponible")
+                                </div>
+                                <div class="card-body">
+                                    <p><i class="fas fa-calendar-plus me-2 text-secondary"></i><strong>Solicitud:</strong> @p.FechaSolicitud.ToShortDateString()</p>
+                                    <p><i class="fas fa-calendar-check me-2 text-success"></i><strong>Préstamo:</strong> @(p.FechaPrestamo?.ToShortDateString() ?? "-")</p>
+                                    <p><i class="fas fa-calendar-times me-2 text-danger"></i><strong>Devolución:</strong> @(p.FechaDevolucion?.ToShortDateString() ?? "-")</p>
+                                </div>
+                                <div class="card-footer text-center">
+                                    @if (p.Estado == "Pendiente")
+                                    {
+                                        <span class="badge bg-warning text-dark">
+                                            <i class="fas fa-clock me-1"></i> Pendiente
+                                        </span>
+                                    }
+                                    else if (p.Estado == "Devuelto")
+                                    {
+                                        <span class="badge bg-success">
+                                            <i class="fas fa-check-circle me-1"></i> Devuelto
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">@p.Estado</span>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+
+        <!-- Favoritos -->
+        <div class="tab-pane fade" id="favoritos" role="tabpanel">
+            @if (!Model.favoritos.Any())
+            {
+                <div class="alert alert-warning text-center shadow-sm p-3">
+                    No has agregado libros a favoritos aún.
+                </div>
+            }
+            else
+            {
+                <div class="row">
+                    @foreach (var libro in Model.favoritos)
+                    {
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm border-0">
+                                <img id="img-libro-@libro.IdLibro" class="card-img-top img-fluid" data-id="@libro.IdLibro" alt="@libro.Descripcion" />
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">@libro.Descripcion</h5>
+                                    <p class="card-text">Autor: @libro.Autor</p>
+                                    <a asp-controller="Catalogo" asp-action="DetalleUsuario" asp-route-id="@libro.IdLibro" class="btn btn-primary btn-sm">
+                                        <i class="fas fa-eye me-1"></i> Ver más
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Animación fade-in para las cards
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelectorAll(".card").forEach((card, index) => {
+                card.style.opacity = 0;
+                setTimeout(() => {
+                    card.style.transition = "opacity 0.5s ease-in";
+                    card.style.opacity = 1;
+                }, index * 150);
+            });
+        });
+
+        // Carga de imágenes de favoritos
+        window.addEventListener("load", function () {
+            const extensiones = ["jpg", "jpeg", "png"];
+            document.querySelectorAll("img[data-id]").forEach(function (img) {
+                const id = img.getAttribute("data-id");
+                let index = 0;
+                function probarSiguiente() {
+                    if (index >= extensiones.length) {
+                        img.src = "/img/default.png";
+                        return;
+                    }
+                    const ext = extensiones[index++];
+                    const prueba = new Image();
+                    prueba.onload = () => img.src = prueba.src;
+                    prueba.onerror = probarSiguiente;
+                    prueba.src = `/img/Lib${id}.${ext}`;
+                }
+                probarSiguiente();
+            });
+        });
+    </script>
+}

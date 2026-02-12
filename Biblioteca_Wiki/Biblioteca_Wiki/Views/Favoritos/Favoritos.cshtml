@@ -1,0 +1,17 @@
+@{
+    ViewData["Title"] = "Favoritos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">Favoritos</h2>
+    <div class="alert alert-warning text-center">
+        Para ver y guardar favoritos, por favor <a asp-controller="Cuenta" asp-action="Login">inicia sesión</a> o regístrate.
+    </div>
+
+    <div class="row">
+        <div class="col-md-12 text-center">
+            <img src="~/images/restringido.png" class="img-fluid" style="max-height: 300px;" />
+        </div>
+    </div>
+</div>

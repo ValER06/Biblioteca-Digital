@@ -1,0 +1,108 @@
+@model Biblioteca_Wiki.Models.Libro
+@{
+    ViewData["Title"] = "Detalle del Libro";
+    var nombreUsuario = Context.Session.GetString("UsuarioNombre") ?? "Usuario";
+    var correoUsuario = Context.Session.GetString("UsuarioCorreo") ?? "correo@ejemplo.com";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">Detalle del Libro</h2>
+
+    <div class="card shadow p-4">
+        <dl class="row">
+            <dt class="col-sm-4">Descripción:</dt>
+            <dd class="col-sm-8">@Model.Descripcion</dd>
+
+            <dt class="col-sm-4">Autor:</dt>
+            <dd class="col-sm-8">@Model.Autor</dd>
+
+            <dt class="col-sm-4">Signatura Tipográfica:</dt>
+            <dd class="col-sm-8">@Model.SignaturaTipografica</dd>
+
+            <dt class="col-sm-4">No. de Adquisición:</dt>
+            <dd class="col-sm-8">@Model.NoAdquisicion</dd>
+
+            <dt class="col-sm-4">Volúmenes:</dt>
+            <dd class="col-sm-8">@Model.Volumenes</dd>
+
+            <dt class="col-sm-4">Fecha de Edición:</dt>
+            <dd class="col-sm-8">@Model.FechaEdicion</dd>
+
+            <dt class="col-sm-4">No. de Edición:</dt>
+            <dd class="col-sm-8">@Model.NoEdicion</dd>
+
+            <dt class="col-sm-4">No. de Páginas:</dt>
+            <dd class="col-sm-8">@Model.NoPaginas</dd>
+
+            <dt class="col-sm-4">ISBN:</dt>
+            <dd class="col-sm-8">@Model.ISBN</dd>
+
+            <dt class="col-sm-4">Ejemplares:</dt>
+            <dd class="col-sm-8">@Model.Ejemplares</dd>
+
+            <dt class="col-sm-4">ID Materia:</dt>
+            <dd class="col-sm-8">@Model.IdMateria</dd>
+
+            <dt class="col-sm-4">ID Rango:</dt>
+            <dd class="col-sm-8">@Model.IdRango</dd>
+
+            <dt class="col-sm-4">ID No Tarjeta:</dt>
+            <dd class="col-sm-8">@Model.IdNoTarjeta</dd>
+
+            <dt class="col-sm-4">ID Editorial:</dt>
+            <dd class="col-sm-8">@Model.IdEditorial</dd>
+
+            <dt class="col-sm-4">ID Lugar:</dt>
+            <dd class="col-sm-8">@Model.IdLugar</dd>
+        </dl>
+
+        <div class="mt-4 d-flex gap-3">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#solicitudModal">
+                <i class="fas fa-book-reader me-2"></i> ¡Quiero llevarlo a casa!
+            </button>
+
+            <form method="post" asp-controller="Favoritos" asp-action="Agregar" asp-route-LibroId="@Model.IdLibro">
+                <button type="submit" class="btn btn-warning">
+                    <i class="fas fa-star me-2"></i> Agregar a Favoritos
+                </button>
+            </form>
+
+            <a asp-controller="Catalogo" asp-action="Invitado" class="btn btn-secondary">
+                <i class="fas fa-arrow-left me-2"></i>Volver al Catálogo
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Solicitud -->
+<div class="modal fade" id="solicitudModal" tabindex="-1" aria-labelledby="solicitudModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title"><i class="fas fa-envelope me-2"></i>Enviar Solicitud a la Encargada</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form method="post" asp-controller="Libros" asp-action="EnviarSolicitud">
+                    <input type="hidden" name="LibroId" value="@Model.IdLibro" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Nombre:</label>
+                        <input type="text" class="form-control" name="NombreUsuario" value="@nombreUsuario" readonly />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Correo:</label>
+                        <input type="email" class="form-control" name="CorreoUsuario" value="@correoUsuario" readonly />
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-success">
+                            <i class="fas fa-paper-plane me-1"></i> Enviar solicitud a encargada
+                        </button>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

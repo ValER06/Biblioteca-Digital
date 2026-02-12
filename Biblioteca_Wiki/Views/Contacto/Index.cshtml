@@ -1,0 +1,69 @@
+@{
+    ViewData["Title"] = "Contacto";
+    Layout = "_Layout";
+}
+
+<div class="mt-4 text-center">
+    <p>¿Te interesa donar libros? 
+        <a href="#" data-bs-toggle="modal" data-bs-target="#donacionModal">Haz clic aquí</a>
+    </p>
+</div>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success text-center">@TempData["Mensaje"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger text-center">@TempData["Error"]</div>
+}
+
+<!-- Modal -->
+<div class="modal fade" id="donacionModal" tabindex="-1" aria-labelledby="donacionModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <form asp-controller="Contacto" asp-action="EnviarDonacion" method="post">
+        @Html.AntiForgeryToken()
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Donar libros</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Cantidad de libros</label>
+                    <input name="Cantidad" type="number" min="1" class="form-control" required />
+                </div>
+                <div class="form-group mt-2">
+                    <label>¿Qué día puedes entregarlos?</label>
+                    <input name="FechaEntrega" type="date" class="form-control" required />
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="submit" class="btn btn-primary">Enviar a encargada</button>
+            </div>
+        </div>
+    </form>
+  </div>
+</div>
+
+<div class="container mt-5">
+    <h2 class="mb-4"><i class="fas fa-share-alt"></i> Redes Sociales</h2>
+
+    <div class="mb-4">
+        <p>Visita nuestra página oficial de Facebook:</p>
+        <a href="https://www.facebook.com/TU-LINK-AQUI" target="_blank" class="btn btn-primary">
+            <i class="fab fa-facebook-f me-2"></i> Facebook
+        </a>
+    </div>
+
+    <h4 class="mb-3 mt-5"><i class="fas fa-map-marker-alt"></i> Ubicación</h4>
+    <p><strong>Dirección:</strong> Calle Gral. Valentín Canalizo 221, Balcones de Huinalá II, 66640 Cdad. Apodaca, N.L.</p>
+    <p><strong>Horario:</strong> Cerrado ⋅ Abre a las 8 a.m. del miércoles</p>
+
+    <div class="ratio ratio-16x9">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3582.2694240825126!2d-100.1786792853661!3d25.78751221301266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662eabe58d334a1%3A0x1f3ac0d2e1e05b61!2sCalle%20Gral.%20Valentin%20Canalizo%20221%2C%20Balcones%20de%20Huinala%20II%2C%2066640%20Cd%20Apodaca%2C%20N.L.!5e0!3m2!1ses-419!2smx!4v1720450020000!5m2!1ses-419!2smx"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+</div>

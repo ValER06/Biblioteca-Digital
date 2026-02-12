@@ -1,0 +1,36 @@
+@model List<Biblioteca_Wiki.Models.Actividad>
+@{
+    ViewData["Title"] = "Notificaciones";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mt-4">Tus notificaciones</h2>
+
+@if (Model == null || !Model.Any())
+{
+    <p>No tienes notificaciones.</p>
+}
+else
+{
+    <ul class="list-group">
+        @foreach (var notificacion in Model)
+        {
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <span>
+                    @notificacion.Mensaje
+                    <br />
+                    <small class="text-muted">@notificacion.Fecha.ToString("dd/MM/yyyy HH:mm")</small>
+                </span>
+                <form asp-action="MarcarLeida" asp-controller="Cuenta" method="post" class="ms-2">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@notificacion.Id" />
+                    <button type="submit" class="btn btn-sm btn-outline-success">Marcar como leída</button>
+                </form>
+            </li>
+        }
+    </ul>
+}
+
+<div class="mt-4">
+    <a asp-action="InformacionUsuario" class="btn btn-secondary">Volver a mi perfil</a>
+</div>

@@ -1,0 +1,349 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Biblioteca_Wiki
+build_property.RootNamespace = Biblioteca_Wiki
+build_property.ProjectDir = C:\Users\User\Biblioteca_Wiki\Biblioteca_Wiki\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\User\Biblioteca_Wiki\Biblioteca_Wiki
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/CambiarContrasenaUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEFkbWluaXN0cmFkb3JcQ2FtYmlhckNvbnRyYXNlbmFVc3VhcmlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/DetalleUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEFkbWluaXN0cmFkb3JcRGV0YWxsZVVzdWFyaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/EstadisticasUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEFkbWluaXN0cmFkb3JcRXN0YWRpc3RpY2FzVXN1YXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/Solicitudes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEFkbWluaXN0cmFkb3JcU29saWNpdHVkZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/Usuarios.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEFkbWluaXN0cmFkb3JcVXN1YXJpb3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Catalogo/Administrador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXENhdGFsb2dvXEFkbWluaXN0cmFkb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Catalogo/Invitado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXENhdGFsb2dvXEludml0YWRvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Catalogo/Usuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXENhdGFsb2dvXFVzdWFyaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Contacto/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXENvbnRhY3RvXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/CambiarContrasena.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxDYW1iaWFyQ29udHJhc2VuYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/InformacionUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxJbmZvcm1hY2lvblVzdWFyaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/MiBiblioteca.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxNaUJpYmxpb3RlY2EuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Notificaciones.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxOb3RpZmljYWNpb25lcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Perfil.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxQZXJmaWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/RecuperarContrasena.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxSZWN1cGVyYXJDb250cmFzZW5hLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Registrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEN1ZW50YVxSZWdpc3RyYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Eventos/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEV2ZW50b3NcQ3JlYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Eventos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEV2ZW50b3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Eventos/VerAsistencias.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEV2ZW50b3NcVmVyQXNpc3RlbmNpYXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/Favoritos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEZhdm9yaXRvc1xGYXZvcml0b3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/FavoritosUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEZhdm9yaXRvc1xGYXZvcml0b3NVc3VhcmlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEZhdm9yaXRvc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/SinPermisos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEZhdm9yaXRvc1xTaW5QZXJtaXNvcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Administrador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEhvbWVcQWRtaW5pc3RyYWRvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEhvbWVcQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEhvbWVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/PanelAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEhvbWVcUGFuZWxBZG1pbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXEhvbWVcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/AgregarLibro.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXExpYnJvc1xBZ3JlZ2FyTGlicm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/CatalogoAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXExpYnJvc1xDYXRhbG9nb0FkbWluLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/Detalle.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXExpYnJvc1xEZXRhbGxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/DetalleUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXExpYnJvc1xEZXRhbGxlVXN1YXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Prestamos/HistorialUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXFByZXN0YW1vc1xIaXN0b3JpYWxVc3VhcmlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Prestamos/PrestamosPendientes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXFByZXN0YW1vc1xQcmVzdGFtb3NQZW5kaWVudGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Shared/_LayoutAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXFNoYXJlZFxfTGF5b3V0QWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXFNoYXJlZFxfVmFsaWRhdGlvblNjcmlwdHNQYXJ0aWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXF9WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXF9WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/CambiarContrasenaUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxDYW1iaWFyQ29udHJhc2VuYVVzdWFyaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/DetalleUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxEZXRhbGxlVXN1YXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/EstadisticasUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxFc3RhZGlzdGljYXNVc3VhcmlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/Solicitudes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxTb2xpY2l0dWRlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Administrador/Usuarios.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxVc3Vhcmlvcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Catalogo/Administrador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0YWxvZ29cQWRtaW5pc3RyYWRvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Catalogo/Invitado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0YWxvZ29cSW52aXRhZG8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Catalogo/Usuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0YWxvZ29cVXN1YXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Contacto/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGFjdG9cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/CambiarContrasena.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXENhbWJpYXJDb250cmFzZW5hLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/InformacionUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXEluZm9ybWFjaW9uVXN1YXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/MiBiblioteca.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXE1pQmlibGlvdGVjYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Notificaciones.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXE5vdGlmaWNhY2lvbmVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Perfil.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXFBlcmZpbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/RecuperarContrasena.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXFJlY3VwZXJhckNvbnRyYXNlbmEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Cuenta/Registrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXFJlZ2lzdHJhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Eventos/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXZlbnRvc1xDcmVhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Eventos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXZlbnRvc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Eventos/VerAsistencias.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXZlbnRvc1xWZXJBc2lzdGVuY2lhcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/Favoritos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmF2b3JpdG9zXEZhdm9yaXRvcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/FavoritosUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmF2b3JpdG9zXEZhdm9yaXRvc1VzdWFyaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmF2b3JpdG9zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Favoritos/SinPermisos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmF2b3JpdG9zXFNpblBlcm1pc29zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Administrador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBZG1pbmlzdHJhZG9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/PanelAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQYW5lbEFkbWluLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/AgregarLibro.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlicm9zXEFncmVnYXJMaWJyby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/CatalogoAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlicm9zXENhdGFsb2dvQWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/Detalle.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlicm9zXERldGFsbGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Libros/DetalleUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGlicm9zXERldGFsbGVVc3VhcmlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Prestamos/HistorialUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc3RhbW9zXEhpc3RvcmlhbFVzdWFyaW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Prestamos/PrestamosPendientes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc3RhbW9zXFByZXN0YW1vc1BlbmRpZW50ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Shared/_LayoutAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRBZG1pbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Biblioteca_Wiki/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QmlibGlvdGVjYV9XaWtpXFZpZXdzXFNoYXJlZFxfTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-np50dadlte
+
+[C:/Users/User/Biblioteca_Wiki/Biblioteca_Wiki/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-edzig41mtk

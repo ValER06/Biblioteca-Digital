@@ -1,0 +1,36 @@
+@model List<Biblioteca_Wiki.Models.Libro>
+@{
+    ViewData["Title"] = "Mis Favoritos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="bg-light p-4 text-center">
+    <div class="container">
+        <h2>Libros favoritos</h2>
+        <input type="text" class="form-control w-50 mx-auto" placeholder="Buscar libro..." />
+    </div>
+</section>
+
+<div class="container mt-5">
+    @if (Model == null || !Model.Any())
+    {
+        <p>No has agregado libros a favoritos.</p>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var libro in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="~/images/default-book.jpg" class="card-img-top" />
+                        <div class="card-body">
+                            <h5 class="card-title">@libro.Descripcion</h5>
+                            <p class="card-text">Autor: @libro.Autor</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

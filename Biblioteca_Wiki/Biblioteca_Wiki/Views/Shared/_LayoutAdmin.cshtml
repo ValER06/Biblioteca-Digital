@@ -1,0 +1,69 @@
+@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Panel Admin</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        /* Navbar minimalista */
+        .navbar-minimalista {
+            background-color: #ffffff;
+            border-bottom: 1px solid #ddd;
+        }
+        .navbar-minimalista .navbar-brand,
+        .navbar-minimalista .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+        }
+        .navbar-minimalista .nav-link:hover {
+            color: #0d6efd !important;
+        }
+        /* Botón cerrar sesión */
+        .btn-outline-light {
+            border-color: #0d6efd;
+            color: #0d6efd;
+        }
+        .btn-outline-light:hover {
+            background-color: #0d6efd;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light navbar-minimalista">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="@Url.Action("Administrador", "Home")">
+                <i class="fas fa-tools me-2"></i> Panel Admin
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="@Url.Action("Agregar", "Libros")">Agregar Libro</a></li>
+                    <li class="nav-item"><a class="nav-link" href="@Url.Action("ListaUsuarios", "Administrador")">Usuarios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="@Url.Action("Eventos", "Administrador")">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="@Url.Action("Solicitudes", "Administrador")">Solicitudes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="@Url.Action("EditarContacto", "Administrador")">Contacto</a></li>
+                    
+                </ul>
+                <span class="navbar-text text-dark me-3">
+                    @HttpContextAccessor.HttpContext?.Session?.GetString("AdminNombre") ?? "Administrador"
+                </span>
+                <a class="btn btn-outline-light" href="@Url.Action("CerrarSesion", "Cuenta")">Cerrar Sesión</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        @RenderBody()
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

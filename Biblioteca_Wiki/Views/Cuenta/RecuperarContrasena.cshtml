@@ -1,0 +1,45 @@
+@model Biblioteca_Wiki.Models.RecuperarContrasenaModel
+
+@{
+    ViewData["Title"] = "Recuperar Contraseña";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0">Recuperar Contraseña</h3>
+                </div>
+                <div class="card-body">
+                    <!-- Asegúrate de que la acción del formulario sea POST y esté apuntando a la URL correcta -->
+                    <form method="post" action="/Cuenta/RecuperarContrasena">
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" class="form-control" id="correo" name="correo" placeholder="Introduce tu correo electrónico" required />
+                        </div>
+
+                        <div class="form-group mt-3">
+                            <button type="submit" class="btn btn-primary btn-block">Enviar enlace de recuperación</button>
+                        </div>
+                    </form>
+
+                    <!-- Mostrar mensajes de error o éxito con TempData -->
+                    @if (TempData["Error"] != null)
+                    {
+                        <div class="alert alert-danger mt-3">
+                            @TempData["Error"]
+                        </div>
+                    }
+
+                    @if (TempData["Success"] != null)
+                    {
+                        <div class="alert alert-success mt-3">
+                            @TempData["Success"]
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
